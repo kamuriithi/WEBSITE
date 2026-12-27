@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CDAM | Center for Data Analytics &amp; Modeling, Chuka University</title>
+<meta name="description" content="The Center for Data Analytics &amp; Modeling (CDAM) at Chuka University offers practical, hands-on training in Data Science, Artificial Intelligence, Modeling and Technology.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { colors: { brand: {
+      purple: '#6D2E9E', red: '#E3262D', sky: '#8ECDE8', green: '#0A9B4A', ink: '#1F1633'
+    } } } }
+  }
+</script>
+</head>
+<body class="font-sans text-slate-800 bg-white">
+
+<!-- TOP BAR -->
+<div class="bg-brand-ink text-white text-sm">
+  <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap justify-between gap-2">
+    <span>Chuka University · Faculty of Science &amp; Technology</span>
+    <span>
+      <a href="mailto:dataanalytics@chuka.ac.ke" class="hover:underline">dataanalytics@chuka.ac.ke</a>
+      <span class="mx-2">|</span>
+      <a href="tel:+254202310512" class="hover:underline">020-2310512/18</a>
+    </span>
+  </div>
+</div>
+
+<!-- HEADER / NAV -->
+<header class="bg-white shadow sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <!-- LOGO: replace the badge below with <img src="logo.png" alt="CDAM logo" class="h-12"> -->
+      <span class="h-12 w-12 rounded-full bg-brand-purple text-white font-extrabold text-xs flex items-center justify-center">CDAM</span>
+      <span class="leading-tight">
+        <span class="block font-extrabold text-brand-red tracking-wide">CHUKA UNIVERSITY</span>
+        <span class="block text-xs text-slate-600">Center for Data Analytics &amp; Modeling</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 font-medium">
+      <a href="#home" class="hover:text-brand-purple">Home</a>
+      <a href="#about" class="hover:text-brand-purple">About</a>
+      <a href="#programs" class="hover:text-brand-purple">Programs</a>
+      <a href="#certificate" class="hover:text-brand-purple">Certificate</a>
+      <a href="#benefits" class="hover:text-brand-purple">Benefits</a>
+      <a href="#impact" class="hover:text-brand-purple">Impact</a>
+      <a href="#contact" class="hover:text-brand-purple">Contact</a>
+      <a href="#enroll" class="bg-brand-red hover:bg-red-700 text-white px-5 py-2 rounded-lg">Enroll</a>
+    </nav>
+    <button id="menuBtn" class="lg:hidden p-2 rounded border text-xl" aria-label="Open menu">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t">
+    <nav class="px-6 py-4 flex flex-col gap-3 font-medium">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#certificate">Certificate</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact</a>
+      <a href="#enroll" class="bg-brand-red text-white px-5 py-2 rounded-lg text-center">Enroll</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="bg-gradient-to-br from-brand-ink via-brand-purple to-brand-purple text-white">
+  <div class="max-w-7xl mx-auto px-6 py-20 md:py-28 text-center">
+    <p class="uppercase tracking-widest text-brand-sky text-sm font-semibold mb-4">Artificial Intelligence · Data Science · Consultancy · Research Hub</p>
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Center for Data Analytics &amp; Modeling</h1>
+    <p class="text-lg md:text-xl max-w-3xl mx-auto mb-4">A hub for cutting-edge training in Data Science, Artificial Intelligence, Modeling and Technology.</p>
+    <p class="italic text-brand-sky mb-10">“Building a community of Data Analysts &amp; Data Engineers”</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="#enroll" class="bg-brand-red hover:bg-red-700 px-7 py-3 rounded-lg font-semibold">Enroll Today</a>
+      <a href="#programs" class="border border-white hover:bg-white hover:text-brand-purple px-7 py-3 rounded-lg font-semibold">Explore Programs</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<section class="max-w-7xl mx-auto px-6 -mt-10 relative z-10">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+      <div class="text-4xl font-extrabold text-brand-purple">132</div>
+      <div class="text-sm text-slate-600 mt-1">Learners trained to date</div>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+      <div class="text-4xl font-extrabold text-brand-purple">17</div>
+      <div class="text-sm text-slate-600 mt-1">Beginner short courses</div>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+      <div class="text-4xl font-extrabold text-brand-purple">90%</div>
+      <div class="text-sm text-slate-600 mt-1">Practical hands-on training</div>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+      <div class="text-4xl font-extrabold text-brand-purple">5 months</div>
+      <div class="text-sm text-slate-600 mt-1">Certificate program</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="scroll-mt-20 max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-start">
+  <div>
+    <h2 class="text-3xl font-extrabold text-brand-purple mb-2">About CDAM</h2>
+    <div class="h-1 w-16 bg-brand-red mb-6"></div>
+    <p class="mb-4">The Center for Data Analytics &amp; Modeling (CDAM) is a hub for cutting-edge training in Data Science, Artificial Intelligence (AI), Modeling and Technology.</p>
+    <p class="mb-4">We empower individuals, professionals and organizations with practical, hands-on skills to extract insights, build predictive models, and drive data-informed decisions.</p>
+    <p>Whether you're a student, researcher, or professional, our short courses are designed to meet the demands of today's data-driven world.</p>
+    <h3 class="font-bold mt-8 mb-3">Gain skills in</h3>
+    <div class="flex flex-wrap gap-2">
+      <span class="bg-brand-sky/40 text-brand-ink px-3 py-1 rounded-full text-sm font-medium">Data Analytics</span>
+      <span class="bg-brand-sky/40 text-brand-ink px-3 py-1 rounded-full text-sm font-medium">Machine Learning</span>
+      <span class="bg-brand-sky/40 text-brand-ink px-3 py-1 rounded-full text-sm font-medium">Generative AI Modeling</span>
+      <span class="bg-brand-sky/40 text-brand-ink px-3 py-1 rounded-full text-sm font-medium">Data ETL &amp; Visualisation</span>
+    </div>
+  </div>
+  <div class="grid gap-4">
+    <h3 class="font-bold text-xl">Services Offered</h3>
+    <div class="border-l-4 border-brand-red bg-slate-50 rounded-r-xl p-6">
+      <h4 class="font-bold text-lg">Short Course Training</h4>
+      <p class="text-slate-600">Practical short courses in data science.</p>
+    </div>
+    <div class="border-l-4 border-brand-purple bg-slate-50 rounded-r-xl p-6">
+      <h4 class="font-bold text-lg">Research</h4>
+      <p class="text-slate-600">Research that leverages AI tools.</p>
+    </div>
+    <div class="border-l-4 border-brand-green bg-slate-50 rounded-r-xl p-6">
+      <h4 class="font-bold text-lg">Consultancy</h4>
+      <p class="text-slate-600">Consultancy services.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="scroll-mt-20 bg-slate-50 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-extrabold text-brand-purple mb-2">Programs &amp; Courses</h2>
+      <div class="h-1 w-16 bg-brand-red mx-auto"></div>
+    </div>
+
+    <!-- Beginners short courses -->
+    <div class="bg-white rounded-2xl shadow p-8 mb-8">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <h3 class="text-2xl font-bold text-brand-red">Beginners Short Courses</h3>
+        <span class="bg-brand-purple text-white px-4 py-1 rounded-full text-sm font-semibold">Kshs 5,000–10,000 per course</span>
+      </div>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2 list-disc list-inside marker:text-brand-red">
+        <li>R for Data Science &amp; Analytics</li>
+        <li>Generative Artificial Intelligence (AI)</li>
+        <li>Data Analytics with AI Tools</li>
+        <li>Python for Data Science with AI</li>
+        <li>Power BI for Business Analytics with AI</li>
+        <li>Tableau for Business Analytics</li>
+        <li>SPSS, STATA for Data Analytics with AI</li>
+        <li>Machine Learning in R with AI</li>
+        <li>Machine Learning in Python with AI</li>
+        <li>SQL for Data Analytics</li>
+        <li>Digital Marketing and AI</li>
+        <li>Deep Learning with Python</li>
+        <li>Mathematical Modeling with R</li>
+        <li>Mathematical Modeling with Python</li>
+        <li>EViews for Econometrics Modeling</li>
+        <li>Gretl for Econometrics Modeling</li>
+        <li>Modern Computer Literacy with AI</li>
+      </ul>
+    </div>
+
+    <!-- Longer courses -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white rounded-2xl shadow p-8">
+        <h3 class="text-xl font-bold text-brand-red mb-4">Analytics &amp; Development Courses</h3>
+        <ul class="space-y-1 font-semibold mb-6">
+          <li>Business Analytics and AI</li>
+          <li>Data Analytics &amp; Modeling</li>
+          <li>Software Development</li>
+        </ul>
+        <dl class="grid grid-cols-2 gap-y-2 text-sm">
+          <dt class="text-slate-500">Intake</dt><dd class="font-medium">Monthly</dd>
+          <dt class="text-slate-500">Tuition fee</dt><dd class="font-medium">Kshs 20,000–30,000 per course</dd>
+          <dt class="text-slate-500">Study mode</dt><dd class="font-medium">Online, Physical</dd>
+          <dt class="text-slate-500">Duration</dt><dd class="font-medium">10–16 weeks</dd>
+        </dl>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-8">
+        <h3 class="text-xl font-bold text-brand-red mb-4">Data Science &amp; Machine Learning Courses</h3>
+        <ul class="space-y-1 font-semibold mb-6">
+          <li>Python 4 Data Science &amp; ML</li>
+          <li>R for Data Science &amp; ML</li>
+        </ul>
+        <dl class="grid grid-cols-2 gap-y-2 text-sm">
+          <dt class="text-slate-500">Intake</dt><dd class="font-medium">Monthly</dd>
+          <dt class="text-slate-500">Tuition fee</dt><dd class="font-medium">Kshs 20,000 per course</dd>
+          <dt class="text-slate-500">Study mode</dt><dd class="font-medium">Online, Physical</dd>
+          <dt class="text-slate-500">Duration</dt><dd class="font-medium">8–10 weeks</dd>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Entry requirements -->
+    <div class="mt-8 bg-brand-ink text-white rounded-2xl p-8">
+      <h3 class="text-xl font-bold mb-4">Entry Requirements (all programs)</h3>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <li class="bg-white/10 rounded-lg p-4">Basic math skills</li>
+        <li class="bg-white/10 rounded-lg p-4">Basic computer skills</li>
+        <li class="bg-white/10 rounded-lg p-4">Desire &amp; curiosity to learn</li>
+        <li class="bg-white/10 rounded-lg p-4">A laptop (Core i5 &amp; above)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section id="certificate" class="scroll-mt-20 py-20 bg-brand-sky/30">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-start">
+    <div>
+      <p class="uppercase tracking-widest text-brand-red text-sm font-semibold mb-2">Certificate Program</p>
+      <h2 class="text-3xl font-extrabold text-brand-purple mb-6">Certificate in Data Analytics, Machine Learning &amp; AI</h2>
+      <dl class="grid grid-cols-2 gap-y-3 mb-6">
+        <dt class="text-slate-600">Intake</dt><dd class="font-semibold">January, May, September</dd>
+        <dt class="text-slate-600">Tuition fee</dt><dd class="font-semibold">Ksh 55,000</dd>
+        <dt class="text-slate-600">Study mode</dt><dd class="font-semibold">Online, Physical</dd>
+        <dt class="text-slate-600">Duration</dt><dd class="font-semibold">5 months</dd>
+        <dt class="text-slate-600">Free virtual internship</dt><dd class="font-semibold">4–8 weeks</dd>
+        <dt class="text-slate-600">Tools</dt><dd class="font-semibold">R, Python, Power BI, SQL, AI</dd>
+      </dl>
+      <a href="#enroll" class="inline-block bg-brand-red hover:bg-red-700 text-white px-7 py-3 rounded-lg font-semibold">Apply for the Certificate</a>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-8">
+      <h3 class="text-xl font-bold mb-6">Certification Learning Path</h3>
+      <ol class="space-y-4">
+        <li class="flex gap-4 items-center"><span class="h-10 w-10 shrink-0 rounded-full bg-brand-purple text-white font-bold flex items-center justify-center">1</span><span>Data Analytics</span></li>
+        <li class="flex gap-4 items-center"><span class="h-10 w-10 shrink-0 rounded-full bg-brand-purple text-white font-bold flex items-center justify-center">2</span><span>Machine Learning and AI</span></li>
+        <li class="flex gap-4 items-center"><span class="h-10 w-10 shrink-0 rounded-full bg-brand-purple text-white font-bold flex items-center justify-center">3</span><span>Business Intelligence</span></li>
+        <li class="flex gap-4 items-center"><span class="h-10 w-10 shrink-0 rounded-full bg-brand-purple text-white font-bold flex items-center justify-center">4</span><span>Internship Project</span></li>
+        <li class="flex gap-4 items-center"><span class="h-10 w-10 shrink-0 rounded-full bg-brand-purple text-white font-bold flex items-center justify-center">5</span><span>Career Services</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="benefits" class="scroll-mt-20 max-w-7xl mx-auto px-6 py-20">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl font-extrabold text-brand-purple mb-2">Key Benefits of Training with CDAM</h2>
+    <div class="h-1 w-16 bg-brand-red mx-auto"></div>
+  </div>
+  <ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">01</span>Gain in-demand skills in Data Science</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">02</span>90% practical hands-on training</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">03</span>Career support and guidance</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">04</span>Learn from industry experts</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">05</span>Free virtual internship guide</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">06</span>Access to resources &amp; certification</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">07</span>Collaboration &amp; networking</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">08</span>Profile creation (GitHub, LinkedIn, RPubs)</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">09</span>Interview guide as a Data Analyst</li>
+    <li class="border rounded-xl p-5"><span class="block text-2xl font-extrabold text-brand-red mb-2">10</span>Affordable and flexible</li>
+  </ol>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="scroll-mt-20 bg-brand-purple text-white py-20">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-3xl font-extrabold mb-2">Our Training Impact</h2>
+      <div class="h-1 w-16 bg-brand-red mb-6"></div>
+      <p class="mb-4">Our training is designed to develop analytical skills among professionals and students through practical, hands-on sessions.</p>
+      <p class="mb-4">The January–June 2026 session attracted 35 learners, including external learners and MSc and PhD students from the Mathematics section.</p>
+      <!-- BREAKDOWN: add the per-group numbers here once they add up to the session total -->
+      <p>To date, 132 learners have been trained in data analytics, machine learning, computer literacy and AI skills.</p>
+    </div>
+    <div class="grid grid-cols-2 gap-4 text-center">
+      <div class="bg-white/10 rounded-2xl p-8">
+        <div class="text-5xl font-extrabold text-brand-sky">132</div>
+        <div class="mt-2 text-sm">Learners trained to date</div>
+      </div>
+      <div class="bg-white/10 rounded-2xl p-8">
+        <div class="text-5xl font-extrabold text-brand-sky">35</div>
+        <div class="mt-2 text-sm">Learners, January–June 2026 session</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENROLL -->
+<section id="enroll" class="scroll-mt-20 py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-extrabold text-brand-purple mb-2">Enroll Today</h2>
+      <div class="h-1 w-16 bg-brand-red mx-auto mb-4"></div>
+      <p class="max-w-2xl mx-auto text-slate-600">Choose a program, then get in touch with us to apply or to ask a question.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl shadow p-8">
+        <h3 class="font-bold text-lg text-brand-red mb-2">Email</h3>
+        <p class="text-slate-600 mb-2">Send your application or enquiry to:</p>
+        <a href="mailto:dataanalytics@chuka.ac.ke" class="font-semibold text-brand-purple hover:underline break-all">dataanalytics@chuka.ac.ke</a>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-8">
+        <h3 class="font-bold text-lg text-brand-red mb-2">Call</h3>
+        <p class="text-slate-600 mb-2">Speak to us on:</p>
+        <a href="tel:+254202310512" class="font-semibold text-brand-purple hover:underline">020-2310512/18</a>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-8">
+        <h3 class="font-bold text-lg text-brand-red mb-2">Visit</h3>
+        <p class="text-slate-600">Faculty of Science &amp; Technology<br>CDAM Lab, SRP Ground Floor<br>Chuka University</p>
+      </div>
+    </div>
+    <div class="text-center mt-10">
+      <a href="mailto:dataanalytics@chuka.ac.ke?subject=CDAM%20Course%20Application" class="inline-block bg-brand-red hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold">Apply by Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact" class="bg-brand-ink text-white">
+  <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-3 gap-10">
+    <div>
+      <h4 class="font-extrabold text-lg mb-2">CDAM · Chuka University</h4>
+      <p class="text-slate-300 text-sm">Center for Data Analytics &amp; Modeling<br>Faculty of Science &amp; Technology</p>
+      <p class="italic text-brand-sky text-sm mt-3">“Building a community of Data Analysts &amp; Data Engineers”</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li><a href="#about" class="hover:text-white">About CDAM</a></li>
+        <li><a href="#programs" class="hover:text-white">Programs &amp; Courses</a></li>
+        <li><a href="#certificate" class="hover:text-white">Certificate Program</a></li>
+        <li><a href="#impact" class="hover:text-white">Training Impact</a></li>
+        <li><a href="#enroll" class="hover:text-white">Enroll</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">Contact</h4>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li>Email: <a href="mailto:dataanalytics@chuka.ac.ke" class="hover:text-white">dataanalytics@chuka.ac.ke</a></li>
+        <li>Phone: <a href="tel:+254202310512" class="hover:text-white">020-2310512/18</a></li>
+        <li>CDAM Lab, SRP Ground Floor, Chuka University</li>
+        <li>Website: <a href="https://cdam.chuka.ac.ke" class="hover:text-white">cdam.chuka.ac.ke</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 text-center text-sm text-slate-400 py-4">
+    © <span id="year"></span> Center for Data Analytics &amp; Modeling, Chuka University.
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  mobileMenu.querySelectorAll('a').forEach(a =>
+    a.addEventListener('click', () => mobileMenu.classList.add('hidden'))
+  );
+  // Current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

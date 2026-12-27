@@ -1,0 +1,104 @@
+{
+  "services": [
+    {
+      "title": "Short Course Training",
+      "text": "Practical short courses in data science."
+    },
+    { "title": "Research", "text": "Research that leverages AI tools." },
+    { "title": "Consultancy", "text": "Consultancy services." }
+  ],
+  "skills": [
+    "Data Analytics",
+    "Machine Learning",
+    "Generative AI Modeling",
+    "Data ETL & Visualisation"
+  ],
+  "programs": [
+    {
+      "title": "Beginners Short Courses",
+      "fee": "Kshs 5,000–10,000 per course",
+      "courses": [
+        "R for Data Science & Analytics",
+        "Generative Artificial Intelligence (AI)",
+        "Data Analytics with AI Tools",
+        "Python for Data Science with AI",
+        "Power BI for Business Analytics with AI",
+        "Tableau for Business Analytics",
+        "SPSS, STATA for Data Analytics with AI",
+        "Machine Learning in R with AI",
+        "Machine Learning in Python with AI",
+        "SQL for Data Analytics",
+        "Digital Marketing and AI",
+        "Deep Learning with Python",
+        "Mathematical Modeling with R",
+        "Mathematical Modeling with Python",
+        "EViews for Econometrics Modeling",
+        "Gretl for Econometrics Modeling",
+        "Modern Computer Literacy with AI"
+      ]
+    },
+    {
+      "title": "Analytics & Development Courses",
+      "fee": "Kshs 20,000–30,000 per course",
+      "duration": "10–16 weeks",
+      "intake": "Monthly",
+      "mode": "Online, Physical",
+      "courses": [
+        "Business Analytics and AI",
+        "Data Analytics & Modeling",
+        "Software Development"
+      ]
+    },
+    {
+      "title": "Data Science & ML Courses",
+      "fee": "Kshs 20,000 per course",
+      "duration": "8–10 weeks",
+      "intake": "Monthly",
+      "mode": "Online, Physical",
+      "courses": ["Python 4 Data Science & ML", "R for Data Science & ML"]
+    }
+  ],
+  "entryRequirements": [
+    "Basic math skills",
+    "Basic computer skills",
+    "Desire & curiosity to learn",
+    "A laptop (Core i5 & above)"
+  ],
+  "certificate": {
+    "title": "Certificate in Data Analytics, Machine Learning & AI",
+    "details": {
+      "Intake": "January, May, September",
+      "Tuition fee": "Ksh 55,000",
+      "Study mode": "Online, Physical",
+      "Duration": "5 months",
+      "Free virtual internship": "4–8 weeks",
+      "Tools": "R, Python, Power BI, SQL, AI"
+    },
+    "modules": [
+      "Data Analytics",
+      "Machine Learning and AI",
+      "Business Intelligence",
+      "Internship Project",
+      "Career Services"
+    ]
+  },
+  "benefits": [
+    "Gain in-demand skills in Data Science",
+    "90% practical hands-on training",
+    "Career support and guidance",
+    "Learn from industry experts",
+    "Free virtual internship guide",
+    "Access to resources & certification",
+    "Collaboration & networking",
+    "Profile creation (GitHub, LinkedIn, RPubs)",
+    "Interview guide as a Data Analyst",
+    "Affordable and flexible"
+  ],
+  "impact": {
+    "total": 132,
+    "session": "January–June 2026",
+    "sessionTotal": 35,
+    "audience": "external learners and MSc and PhD students in the Mathematics section",
+    "breakdown": []
+  }
+}
